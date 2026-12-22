@@ -1,0 +1,462 @@
+.summitfuel {
+  background: #fff;
+  color: #111;
+  --edge: 5.5vw;
+  --impact: 'Barlow Condensed', Impact, sans-serif;
+}
+.summitfuel h1,
+.summitfuel h2,
+.summitfuel h3,
+.fuel-btn,
+.ticker,
+.summitfuel .cta {
+  font-family: var(--impact);
+  font-weight: 900;
+  text-transform: uppercase;
+  line-height: 0.93;
+  letter-spacing: -0.03em;
+}
+.summitfuel h2 {
+  font-size: clamp(52px, 5.7vw, 102px);
+}
+.fuel-top,
+.fuel-top nav,
+.fuel-text,
+.fuel-range button,
+.fuel-btn,
+.fuel-copy span,
+.ticker,
+.ticker > div,
+.ticker span {
+  display: flex;
+  align-items: center;
+}
+.fuel-top {
+  justify-content: space-between;
+  gap: 24px;
+  padding: 0 var(--edge);
+  height: 82px;
+}
+.fuel-top .wordmark {
+  width: 205px;
+}
+.fuel-top nav {
+  gap: 3vw;
+  font-size: 14px;
+  font-weight: 680;
+}
+.fuel-top nav > *:hover,
+.fuel-text:hover,
+.fuel-range button:hover {
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+.fuel-btn {
+  font-size: 21px;
+  gap: 22px;
+  background: #111;
+  color: white;
+  justify-content: center;
+  min-height: 56px;
+  padding: 0 27px;
+  letter-spacing: 0.008em;
+}
+.fuel-top .fuel-btn {
+  min-height: 42px;
+  font-size: 17px;
+  gap: 12px;
+  padding: 0 20px;
+}
+.fuel-btn:hover,
+.summitfuel .cta:hover {
+  background: white;
+  color: #111;
+  box-shadow: 0 0 0 2px #111;
+}
+.fuel-hero {
+  background: #ff5000;
+  position: relative;
+  isolation: isolate;
+  min-height: clamp(550px, 45vw, 800px);
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+.fuel-hero > img {
+  position: absolute;
+  right: 1%;
+  top: 0;
+  width: 55%;
+  height: 100%;
+  object-fit: contain;
+  z-index: -1;
+  mask-image: linear-gradient(90deg, transparent 2%, #000 18%, #000 88%, transparent);
+}
+.fuel-copy {
+  padding: 46px 0 52px var(--edge);
+}
+.fuel-copy span,
+.race span,
+.quiz small {
+  font-size: 13px;
+  letter-spacing: 0.115em;
+  text-transform: uppercase;
+  font-weight: 800;
+  gap: 7px;
+}
+.fuel-copy h1 {
+  font-style: italic;
+  font-size: clamp(99px, 10.9vw, 214px);
+  line-height: 0.82;
+  letter-spacing: -0.045em;
+  margin: 20px 0 27px -0.04em;
+}
+.fuel-copy em {
+  color: white;
+}
+.fuel-copy p {
+  font-size: clamp(17px, 1.32vw, 23px);
+  font-weight: 580;
+  line-height: 1.42;
+  letter-spacing: -0.026em;
+  margin-bottom: 33px;
+}
+.fuel-text,
+.fuel-range button {
+  gap: 6px;
+  font-weight: 720;
+  font-size: 15px;
+}
+.ticker {
+  background: #111;
+  color: white;
+  height: 68px;
+  overflow: hidden;
+  font-size: 25px;
+  font-style: italic;
+  letter-spacing: 0.005em;
+}
+.ticker span {
+  white-space: nowrap;
+}
+.ticker i {
+  margin: 0 4.1vw;
+  display: block;
+  width: 32px;
+  height: 19px;
+  background: var(--accent);
+  mask: url('/brands/summit-fuel/logos/symbol-primary.png') center/contain no-repeat;
+}
+.fuel-range {
+  padding: 60px var(--edge) 84px;
+}
+.fuel-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+.fuel-grid a > div {
+  overflow: hidden;
+}
+.fuel-grid img {
+  width: 100%;
+  transition: transform 0.35s;
+}
+.fuel-grid a:hover img {
+  transform: scale(1.05);
+}
+.fuel-grid h3 {
+  font-size: 32px;
+  margin: 20px 0 9px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.fuel-grid p {
+  font-weight: 500;
+  color: #555;
+}
+.race {
+  display: flex;
+  align-items: center;
+  position: relative;
+  isolation: isolate;
+  color: white;
+  min-height: clamp(470px, 45vw, 880px);
+  padding: 40px var(--edge);
+  background: #111;
+}
+.race:after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(90deg, #000b, transparent);
+}
+.race h2 {
+  font-size: clamp(72px, 8vw, 190px);
+  margin: 16px 0 35px;
+  font-style: italic;
+}
+.race .fuel-btn,
+.fuel-detail .fuel-btn {
+  background: #ff5400;
+  color: #111;
+}
+.race .fuel-btn:hover,
+.fuel-detail .fuel-btn:hover {
+  background: white;
+}
+.fuel-detail {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8vw;
+  align-items: center;
+  padding: 45px var(--edge) 90px;
+}
+.fuel-detail h2 {
+  margin: 30px 0 10px;
+}
+.fuel-detail img {
+  width: 100%;
+}
+.fuel-detail p {
+  margin: 20px 0;
+  max-width: 420px;
+}
+.fuel-detail .fuel-text {
+  margin-top: 28px;
+}
+.summitfuel .cta {
+  background: #111;
+  border-radius: 0;
+  font-size: 20px;
+  letter-spacing: 0.005em;
+  color: white;
+}
+.summitfuel .pad h2,
+.summitfuel .auth-content h2 {
+  font: italic 900 44px/0.96 var(--impact);
+}
+.summitfuel .modal,
+.summitfuel input,
+.summitfuel select {
+  border-radius: 0;
+}
+.quiz .response {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  font-weight: 600;
+  padding: 16px 0;
+  border-bottom: 1px solid #ccc;
+}
+.quiz h2 {
+  margin: 16px 0 28px;
+}
+.response:hover {
+  color: #db4100;
+}
+@media (max-width: 1000px) {
+  .fuel-top nav {
+    gap: 20px;
+    font-size: 13px;
+  }
+  .fuel-top {
+    height: 70px;
+  }
+  .fuel-top .wordmark {
+    width: 165px;
+  }
+  .fuel-copy .flex {
+    gap: 12px;
+  }
+  .fuel-hero > img {
+    right: -3%;
+    object-fit: cover;
+  }
+  .fuel-grid {
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 40px;
+  }
+}
+@media (max-width: 900px) {
+  .fuel-top nav {
+    display: none;
+  }
+  .fuel-top > a {
+    margin-right: auto;
+  }
+  .fuel-text {
+    font-size: 13px;
+  }
+  .fuel-btn {
+    padding: 0 18px;
+    font-size: 18px;
+    gap: 13px;
+  }
+  .fuel-copy h1 {
+    font-size: 11.7vw;
+  }
+}
+@media (max-width: 680px) {
+  .fuel-top {
+    gap: 6px;
+    padding: 0 3vw;
+    height: 64px;
+  }
+  .fuel-top .wordmark {
+    width: 128px;
+  }
+  .fuel-top .flex {
+    gap: 1px;
+  }
+  .fuel-top .fuel-btn {
+    padding: 0 8px;
+    min-height: 35px;
+    font-size: 14px;
+    gap: 4px;
+  }
+  .fuel-top .fuel-btn svg {
+    width: 14px;
+  }
+  .fuel-hero {
+    padding-top: 68vw;
+    min-height: auto;
+  }
+  .fuel-hero > img {
+    top: -2vw;
+    right: -12%;
+    width: 114%;
+    height: 91vw;
+    object-fit: contain;
+    mask-image: linear-gradient(180deg, #000 80%, transparent);
+  }
+  .fuel-copy {
+    padding: 0 var(--edge) 36px;
+  }
+  .fuel-copy h1 {
+    margin: 13px 0 18px;
+    font-size: 19vw;
+  }
+  .fuel-copy span {
+    font-size: 10px;
+  }
+  .fuel-copy p {
+    margin-bottom: 20px;
+    font-size: 15px;
+  }
+  .fuel-copy .flex {
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .fuel-copy .fuel-btn {
+    height: 48px;
+    min-height: 0;
+    font-size: 16px;
+    padding: 0 13px;
+  }
+  .ticker {
+    font-size: 20px;
+    height: 53px;
+  }
+  .fuel-range {
+    padding: 40px var(--edge);
+  }
+  .fuel-range h2 {
+    font-size: 40px;
+  }
+  .fuel-range button {
+    font-size: 12px;
+  }
+  .fuel-grid {
+    gap: 24px 12px;
+  }
+  .fuel-grid h3 {
+    font-size: 24px;
+  }
+  .fuel-grid p {
+    font-size: 13px;
+  }
+  .race h2 {
+    font-size: 57px;
+  }
+  .fuel-detail {
+    grid-template-columns: 1fr;
+  }
+}
+.fuel-copy h1 {
+  letter-spacing: -0.008em;
+  font-size: clamp(90px, 10.3vw, 210px);
+}
+.summitfuel h2,
+.summitfuel h3,
+.summitfuel .pad h2,
+.summitfuel .auth-content h2 {
+  letter-spacing: 0.003em;
+}
+@media (min-width: 681px) {
+  .fuel-hero > img {
+    width: min(52%, clamp(550px, 45vw, 800px));
+    right: 2%;
+    object-fit: cover;
+    mask-image: linear-gradient(90deg, transparent, #000 14%, #000 82%, transparent);
+  }
+}
+@media (min-width: 681px) and (max-width: 1050px) {
+  .fuel-hero {
+    min-height: 50vw;
+  }
+  .fuel-hero > img {
+    right: -2%;
+    width: 52%;
+  }
+  .fuel-copy h1 {
+    font-size: 10.4vw;
+  }
+  .fuel-copy .flex {
+    flex-wrap: wrap;
+  }
+  .fuel-copy p {
+    margin-bottom: 23px;
+  }
+  .fuel-copy {
+    padding-block: 35px;
+  }
+  .fuel-copy .fuel-btn {
+    gap: 6px;
+    font-size: 17px;
+    padding: 0 14px;
+    min-height: 46px;
+  }
+}
+@media (max-width: 680px) {
+  .fuel-hero {
+    padding-top: 86vw;
+  }
+  .fuel-hero > img {
+    width: 100%;
+    height: 88vw;
+    right: 0;
+    top: 0;
+  }
+  .fuel-copy h1 {
+    font-size: 19vw;
+  }
+}
+@media (max-width: 360px) {
+  .fuel-top .wordmark {
+    width: 104px;
+  }
+  .fuel-top .fuel-btn svg {
+    display: none;
+  }
+}
+@media (max-width: 680px) {
+  .fuel-hero > img {
+    mask-image:
+      linear-gradient(180deg, #000 80%, transparent),
+      linear-gradient(90deg, transparent 5%, #000 13%, #000 85%, transparent 94%);
+    mask-composite: intersect;
+  }
+}
